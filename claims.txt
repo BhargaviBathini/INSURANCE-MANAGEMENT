@@ -1,3 +1,4 @@
+@"
 Insurance Claims
 Claim ID: CLM001
 Customer ID: CUST101
@@ -5,10 +6,11 @@ Claim Type: Hospitalization
 Claim Amount: 25000
 Claim Status: Pending
 
-Claim Management – Version 2
+Claim Management - Version 2
 Claim ID: CLM002
 Customer ID: CUST102
 Claim Type: Vehicle Accident
 Claim Amount: 75000
 Claim Status: Under Review
 Claim Verification: Mandatory
+"@ | Set-Content claims.txt -Encoding utf8
